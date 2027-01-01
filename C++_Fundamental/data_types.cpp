@@ -1,6 +1,12 @@
 #include <iostream>
 using namespace std;
 
+// Example 10: Void
+void showMessage()
+{
+    cout << "Void function returns nothing." << endl;
+}
+
 int main()
 {
     // Example 1: Short Integer
@@ -38,6 +44,8 @@ int main()
     // Example 9: String
     string name = "Aliyan Khan";
     cout << "String: " << name << endl;
+
+    showMessage();
 
     return 0;
 }
